@@ -1,5 +1,5 @@
-# One More Pencil — Launcher Windows
+# One More Pencil sur CapiGames
 
-Téléchargez **OneMorePencil-Launcher.exe** dans les [releases](https://github.com/capisoft-lib/OneMorePencil-Launcher/releases).
+[Télécharger le launcher CapiGames pour Windows](https://capigames.capitainegreenpearl.chatgpt.site/download/launcher).
 
-Ouvrez le launcher, connectez-vous à Steam et choisissez **Installer et jouer**. L’accès au jeu requiert un compte Steam autorisé.
+Ouvre le launcher pour retrouver One More Pencil et les autres jeux attribués à ton compte Steam dans [ta bibliothèque CapiGames](https://capigames.capitainegreenpearl.chatgpt.site/).
